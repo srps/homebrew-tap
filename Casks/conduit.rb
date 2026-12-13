@@ -1,6 +1,6 @@
 cask "conduit" do
-  version "0.6.2"
-  sha256 "ebca4557c09bf32b942095c1810494837700536139dab3a3eb2ab328ef079a0e"
+  version "0.7.0"
+  sha256 "b799a5d95020d7be7733f7107306b281a4caaef149e5a92b846c559562d8e081"
 
   url "https://github.com/srps/Conduit/releases/download/v#{version}/Conduit-#{version}-macOS26-arm64.dmg"
   name "Conduit"
